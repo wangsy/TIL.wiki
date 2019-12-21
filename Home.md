@@ -38,4 +38,5 @@ ruby 에서 `attr_accessor` 지정해 주면, instance variable 이 method 처�
     end
 ```
 
-[2019 12-18](./2019/20191218)
+[2019 12-18](./2019/20191218.md)
+
